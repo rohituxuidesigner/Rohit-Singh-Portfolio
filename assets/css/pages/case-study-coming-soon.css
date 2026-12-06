@@ -1,0 +1,65 @@
+/* Page Stylesheet - Coming Soon Case Studies Shared Sections */
+/* ==========================================================================
+   Page Styles: Billing Sathi Coming Soon (case-study-billing-sathi.html)
+   ========================================================================== */
+
+
+/* --- Extracted Inline Classes for case-study-billing-sathi.html --- */
+.case-study-page .cs-soon-breadcrumb-bg {
+    background-image: url(../../images/backgrounds/breadcrumb-pattern.jpg);
+}
+
+.case-study-page .cs-soon-text-red-fw-bold {
+    color: var(--mystory-base, #e40a2d) !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.case-study-page .cs-soon-text-dark-fw-bold {
+    color: #0F172A !important;
+    font-weight: 800;
+}
+
+.case-study-page .cs-soon-img-cover {
+    object-fit: cover;
+}
+
+/* --- Extracted Inline Classes for case-study-easy-automobile.html --- */
+.case-study-page .cs-soon-breadcrumb-bg {
+    background-image: url(../../images/backgrounds/breadcrumb-pattern.jpg);
+}
+
+.case-study-page .cs-soon-text-red-fw-bold {
+    color: var(--mystory-base, #e40a2d) !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.case-study-page .cs-soon-text-dark-fw-bold {
+    color: #0F172A !important;
+    font-weight: 800;
+}
+
+.case-study-page .cs-soon-img-cover {
+    object-fit: cover;
+}
+
+/* --- Extracted Inline Classes for case-study-easy-colonizer.html --- */
+.case-study-page .cs-soon-breadcrumb-bg {
+    background-image: url(../../images/backgrounds/breadcrumb-pattern.jpg);
+}
+
+.case-study-page .cs-soon-text-red-fw-bold {
+    color: var(--mystory-base, #e40a2d) !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.case-study-page .cs-soon-text-dark-fw-bold {
+    color: #0F172A !important;
+    font-weight: 800;
+}
+
+.case-study-page .cs-soon-img-cover {
+    object-fit: cover;
+}
